@@ -1,0 +1,38 @@
+{
+  "dialogueId": "stage1_intro",
+  "lines": [
+    {
+      "speakerId": "narration",
+      "speakerName": "",
+      "isNarration": true,
+      "text": "어두운 무대 위, 줄에 매달린 인형이 조용히 흔들리고 있습니다.",
+      "beforeEvents": [
+        { "id": "LockPuppetControl", "args": [], "wait": false },
+        { "id": "PauseGauge", "args": [], "wait": false }
+      ],
+      "afterEvents": []
+    },
+    {
+      "speakerId": "director",
+      "speakerName": "인형극 단장",
+      "isNarration": false,
+      "text": "관객들은 지루한 걸 싫어하지. 자, 먼저 팔을 한 번 흔들어 볼까?",
+      "beforeEvents": [],
+      "afterEvents": [
+        { "id": "ImpulsePart", "args": ["RightForeArm", "0", "8"], "wait": false },
+        { "id": "Wait", "args": ["0.6"], "wait": true }
+      ]
+    },
+    {
+      "speakerId": "director",
+      "speakerName": "인형극 단장",
+      "isNarration": false,
+      "text": "좋아! 이제 직접 줄을 당기고 끊어서 무대를 뒤집어 놓으렴!",
+      "beforeEvents": [],
+      "afterEvents": [
+        { "id": "UnlockPuppetControl", "args": [], "wait": false },
+        { "id": "ResumeGauge", "args": [], "wait": false }
+      ]
+    }
+  ]
+}

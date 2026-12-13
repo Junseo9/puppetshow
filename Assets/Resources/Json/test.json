@@ -1,0 +1,49 @@
+{
+    "lines" : [{
+            "Events" : [{ "type" : "upCurtain", "args" : [{ "speaker" : "narration", "text" : "Your face" }] }]
+        },
+        {
+            "Events" : [{ "type" : "OpenCoffin", "args" : [{}] }]
+        },
+        
+        {
+            "Events" : [{ "type" : "dialogue", "args" : [{ "speaker" : "narration", "text" : "..." }] }]
+        },
+        {
+            "Events" : [{ "type" : "waitForClick", "args" : [{ }] }]
+        },        
+        {
+            "Events" : [{ "type" : "dialogue", "args" : [{ "speaker" : "narration", "text" : "예행 연습을 하고 있었어요. 어차피 곧 들어갈 곳이니깐요." }] }]
+        },
+        {
+            "Events" : [{ "type" : "waitForClick", "args" : [{ }] }]
+        },        
+        {
+            "Events" : [{ "type" : "dialogue", "args" : [{ "speaker" : "narration", "text" : "관을 두드리며 저를 깨우려 한 사람은 있어도, 관을 박살낸 사람은 당신이 처음이네요." }] }]
+        },
+        {
+            "Events" : [{ "type" : "waitForClick", "args" : [{ }] }]
+        },        
+        {
+            "Events" : [{ "type" : "dialogue", "args" : [{ "speaker" : "narration", "text" : "제가 지금까지 당신에게 받았던 꽃들을 전부 관의 장식으로 넣은 것이 못마땅한가요? 아니면..." }] }]
+        },
+        {
+            "Events" : [{ "type" : "waitForClick", "args" : [{ }] }]
+        },
+        {
+            "Events" : [{ "type" : "dialogue", "args" : [{ "speaker" : "narration", "text" : "당신은 내가 죽지 않길 원하나요?" }] }]
+        },
+        {
+            "Events" : [{ "type" : "waitForClick", "args" : [{ }] }]
+        },
+        {
+            "Events" : [{ "type" : "ZiralShow1", "args" : [{ }] }]
+        },
+        {
+            "Events" : [{ "type" : "dialogue", "args" : [{ "speaker" : "narration", "text" : "그만큼 내가 죽길 원치 않는군요..." }] }]
+        },
+        {
+            "Events" : [{ "type" : "waitForClick", "args" : [{ }] }]
+        }
+    ]
+}   
