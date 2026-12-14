@@ -2769,8 +2769,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Hello My name is Haon Kim and my job is traveler. my hobby is meditation and reading book. '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 4f81a8a5d9f76614c9f60428b0fc3823, type: 2}
-  m_sharedMaterial: {fileID: -1401060196959895703, guid: 4f81a8a5d9f76614c9f60428b0fc3823, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 127241dc18fa7fb4f834f93154106260, type: 2}
+  m_sharedMaterial: {fileID: -5716934654302351523, guid: 127241dc18fa7fb4f834f93154106260, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

@@ -244,7 +244,7 @@ public class GameManager : MonoBehaviour
         StartCoroutine(textManager.PlayTypewriter("Move the jester however you like. Shake him from side to side, make him flail wildly, anything goes.", CutSceneText));
         controllPlayer.CanHandle = true;
         countScore.goCount = true;
-        yield return new WaitUntil(() => countScore.totalscore > 150);
+        yield return new WaitUntil(() => countScore.totalscore > 50);
         controllPlayer.CanHandle = false;
         countScore.goCount = false;
         StartCoroutine(SIbal());
@@ -330,7 +330,7 @@ public class GameManager : MonoBehaviour
         StartCoroutine(textManager.PlayTypewriter("Move the jester to show off just how much he flails?", CutSceneText));
         controllPlayer.CanHandle = true;
         countScore.goCount = true;
-        float flailTarget1 = countScore.totalscore + 120f;
+        float flailTarget1 = countScore.totalscore + 40f;
         yield return new WaitUntil(() => countScore.totalscore > flailTarget1);
         controllPlayer.CanHandle = false;
         countScore.goCount = false;
@@ -350,7 +350,7 @@ public class GameManager : MonoBehaviour
         StartCoroutine(textManager.PlayTypewriter("Move the jester again!", CutSceneText));
         controllPlayer.CanHandle = true;
         countScore.goCount = true;
-        float flailTarget2 = countScore.totalscore + 100f;
+        float flailTarget2 = countScore.totalscore + 40f;
         yield return new WaitUntil(() => countScore.totalscore > flailTarget2);
         controllPlayer.CanHandle = false;
         countScore.goCount = false;
